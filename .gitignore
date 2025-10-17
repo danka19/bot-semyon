@@ -1,0 +1,11 @@
+bin/
+build/
+dist/
+*.log
+.env
+vendor/
+coverage.*
+*.out
+.idea/
+.vscode/
+.DS_Store
